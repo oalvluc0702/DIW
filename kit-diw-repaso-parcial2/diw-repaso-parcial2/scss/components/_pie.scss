@@ -7,4 +7,27 @@
   color: $color-suave;
   font-size: 0.875rem;
   // ✍️ SIN MIRAR 1 · Escribe aquí
+  display: grid;
+  grid-template-areas: 
+  "horario"
+  "contacto"
+  "redes";
+  
+  @include desde($bp-lg){
+    grid-template-areas:
+    "contacto horario redes";
+    grid-template-columns: 2fr 2fr 1fr;
+  }
+}
+.pie__contacto{
+  padding: $space-md;
+  grid-area: contacto;
+}
+.pie__horario{
+  padding: $space-md;
+  grid-area: horario;
+}
+.pie__redes{
+  padding: $space-md;
+  grid-area: redes;
 }

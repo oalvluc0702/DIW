@@ -11,10 +11,13 @@
 @use "../tokens" as *;
 
 .puesto {
+  
   overflow: hidden;
   border-radius: $radius-md;
   background: $color-superficie;
   // ✍️ 2b · Escribe aquí el flex de la tarjeta
+  display:flex;
+  flex-direction: column;
 
   &__imagen {
     width: 100%;
@@ -23,6 +26,9 @@
   &__cuerpo {
     padding: $space-md;
     // ✍️ 2b · Escribe aquí el flex del cuerpo
+    display: flex;
+    flex-direction: column;
+    flex: 1;
   }
 
   &__titulo {
@@ -43,5 +49,6 @@
     background: $color-marca;
     text-decoration: none;
     // ✍️ 2b · Escribe aquí lo que lo manda al fondo
-  }
+    margin-top: auto;
+  } 
 }
