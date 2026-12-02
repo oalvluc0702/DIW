@@ -20,3 +20,44 @@
 @use "../tokens" as *;
 
 // ✍️ 3 · Escribe aquí la regla .oferta { … }
+.oferta{
+    background-color: $color-superficie;
+    border: 2px solid $color-marca-suave;
+    border-radius: $radius-md;
+    padding: $space-md;
+
+    &__titulo{
+        margin: 0 0 $space-xs;
+    }
+    &__texto{
+        color: $color-suave;
+    }
+    &__precio{
+        font-weight: 700;
+        color: $color-marca;
+    }
+    &__boton{
+        padding: $space-sm;
+        border-radius: $radius-md;
+        color: $color-sobre-marca;
+        background-color: $color-marca;
+        text-decoration: none;
+        &:hover{
+            background-color: $color-texto;
+        }
+    }
+    &--destacada{
+        border-color: $color-acento;
+        background-color: $color-acento-suave;
+        
+        /* esto es para el opcional, si lo pones rompe el test
+        .oferta__boton {
+            background-color: $color-acento;
+            
+            &:hover {
+            background-color: $color-texto;
+            }
+        } */
+        
+    }
+}
